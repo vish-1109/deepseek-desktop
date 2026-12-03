@@ -38,7 +38,7 @@ Download the latest Linux release from the [GitHub Releases](https://github.com/
 ### Debian / Ubuntu (`.deb`)
 
 ```bash
-sudo apt install ./deepseek-desktop_1.0.0_amd64.deb
+sudo apt install ./deepseek-desktop_1.1.0_amd64.deb
 ```
 
 ### Universal Linux (`AppImage`)

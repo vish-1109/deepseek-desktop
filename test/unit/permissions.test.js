@@ -104,3 +104,20 @@ test('combined audio+video prompt saves both media and camera decisions', async 
   assert.equal(env.perms.media, 'granted');
   assert.equal(env.perms.camera, 'granted');
 });
+
+test('clipboard-sanitized-write is allowed for DeepSeek even when clipboard read is denied', async () => {
+  const env = createMockEnv({ clipboard: 'denied' });
+  assert.equal(env.check('clipboard-sanitized-write', 'https://chat.deepseek.com/'), true);
+  assert.equal(env.check('clipboard-read', 'https://chat.deepseek.com/'), false);
+  assert.equal(env.check('clipboard-sanitized-write', 'https://evil.example/'), false);
+
+  const writeAllowed = await env.request('clipboard-sanitized-write', {
+    requestingUrl: 'https://chat.deepseek.com/',
+  });
+  const readAllowed = await env.request('clipboard-read', {
+    requestingUrl: 'https://chat.deepseek.com/',
+  });
+  assert.equal(writeAllowed, true);
+  assert.equal(readAllowed, false);
+  assert.equal(env.prompted.length, 0);
+});

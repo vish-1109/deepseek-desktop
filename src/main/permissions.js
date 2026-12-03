@@ -76,6 +76,7 @@ function installSessionPermissions(targetSession, { settingsStore, permissionDia
       return permission === 'clipboard-sanitized-write';
     }
     if (!isAllowedDeepSeekUrl(urlToCheck)) return false;
+    if (permission === 'clipboard-sanitized-write') return true;
 
     const storedPerms = settingsStore.get('permissions') || {};
     if (permission === 'media' && details.mediaType === 'unknown' && !details.mediaTypes?.length) {
@@ -96,6 +97,10 @@ function installSessionPermissions(targetSession, { settingsStore, permissionDia
     if (!isAllowedDeepSeekUrl(requestingUrl)) {
       logger.warn('permissions', `Denied permission "${permission}" from untrusted origin`);
       callback(false);
+      return;
+    }
+    if (permission === 'clipboard-sanitized-write') {
+      callback(true);
       return;
     }
 

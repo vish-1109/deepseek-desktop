@@ -61,6 +61,11 @@
   </keywords>
 
   <releases>
+    <release version="1.1.0" date="2026-12-03">
+      <description>
+        <p>Upgraded to Electron 45, allowed one-click code snippet copying without blocking clipboard prompts, refined the Settings permissions layout, and polished Material 3 overlay tokens.</p>
+      </description>
+    </release>
     <release version="1.0.0" date="2026-11-13">
       <description>
         <p>Initial release featuring isolated browser views with strict sandboxing, Material 3 Linux settings and control chrome, Wayland and X11 display support, PipeWire screen sharing, system tray and quick-toggle support, and AppImage packaging alongside the native Debian package.</p>

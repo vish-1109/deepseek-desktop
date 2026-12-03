@@ -96,7 +96,7 @@ window.addEventListener('DOMContentLoaded', () => {
     const aboutVersion = document.getElementById('about-version');
     const aboutRuntime = document.getElementById('about-runtime');
     const aboutSession = document.getElementById('about-session');
-    if (aboutVersion) aboutVersion.textContent = `v${meta.appVersion || '1.0.0'} (${meta.license || 'GPL-3.0'})`;
+    if (aboutVersion) aboutVersion.textContent = `v${meta.appVersion || '1.1.0'} (${meta.license || 'GPL-3.0'})`;
     if (aboutRuntime) aboutRuntime.textContent = `Electron ${meta.electronVersion || '-'} / Chrome ${meta.chromeVersion || '-'}`;
     if (aboutSession) aboutSession.textContent = (meta.sessionType || 'unknown').toUpperCase();
   }

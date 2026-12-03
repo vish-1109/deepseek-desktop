@@ -466,21 +466,26 @@
 
             <div class="setting-item">
               <div class="setting-text">
-                <span class="setting-label">Web notifications &amp; clipboard</span>
-                <span class="setting-sublabel">Allow DeepSeek pages to request desktop notifications and clipboard read access.</span>
+                <span class="setting-label">Web notifications</span>
+                <span class="setting-sublabel">Allow DeepSeek pages to request desktop notifications.</span>
               </div>
-              <div class="btn-group">
-                <select class="setting-select" id="perm-notifications" style="min-width: 120px;">
-                  <option value="ask">Notify: Ask</option>
-                  <option value="granted">Notify: Allow</option>
-                  <option value="denied">Notify: Block</option>
-                </select>
-                <select class="setting-select" id="perm-clipboard" style="min-width: 130px;">
-                  <option value="ask">Clip: Ask</option>
-                  <option value="granted">Clip: Allow</option>
-                  <option value="denied">Clip: Block</option>
-                </select>
+              <select class="setting-select" id="perm-notifications">
+                <option value="ask">Ask every time</option>
+                <option value="granted">Allow</option>
+                <option value="denied">Block</option>
+              </select>
+            </div>
+
+            <div class="setting-item">
+              <div class="setting-text">
+                <span class="setting-label">Clipboard read access</span>
+                <span class="setting-sublabel">Allow DeepSeek pages to read from your clipboard (copying code snippets is always allowed).</span>
               </div>
+              <select class="setting-select" id="perm-clipboard">
+                <option value="ask">Ask every time</option>
+                <option value="granted">Allow</option>
+                <option value="denied">Block</option>
+              </select>
             </div>
 
             <div class="setting-item">

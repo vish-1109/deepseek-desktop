@@ -2,7 +2,7 @@
   "name": "deepseek-desktop",
   "productName": "DeepSeek",
   "desktopName": "io.github.vish1109.deepseek.desktop",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Desktop client for DeepSeek providing a native desktop experience on Linux.",
   "main": "src/main/main.js",
   "scripts": {
@@ -28,7 +28,7 @@
   },
   "homepage": "https://github.com/vish-1109/deepseek-desktop",
   "devDependencies": {
-    "electron": "^40.2.1",
+    "electron": "^45.6.0",
     "electron-builder": "^26.7.0"
   },
   "build": {
